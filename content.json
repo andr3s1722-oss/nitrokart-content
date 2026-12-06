@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "prices": { "gokart": 28000, "buggy1": 40000, "buggy2": 50000 },
+  "whatsapp": ["573165694557", "573223101635"],
+  "hero": "",
+  "gallery": [
+    { "src": "photos/buggy.jpg", "caption": "Buggy" },
+    { "src": "photos/go-kart-azul.jpg", "caption": "Go kart" },
+    { "src": "photos/go-kart-y-buggy.jpg", "caption": "Go kart y buggy" },
+    { "src": "photos/vista-pueblo.jpg", "caption": "Con vista a Zapatoca" }
+  ]
+}
